@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sweet Choco">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6a3922"/><stop offset="1" stop-color="#2b130b"/></linearGradient>
+  <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1d4"/><stop offset="1" stop-color="#e7b87c"/></linearGradient>
+  <linearGradient id="caramel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0b66c"/><stop offset="1" stop-color="#b96328"/></linearGradient>
+  <linearGradient id="choc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a65a30"/><stop offset="1" stop-color="#4a2113"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="2.3"/><feOffset dy="2"/><feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <rect x="2" y="2" width="124" height="124" rx="29" fill="url(#bg)"/>
+ <path d="M83 28c-6-8-17-11-29-8-14 3-23 12-23 23 0 12 12 17 27 21 16 4 25 8 25 17 0 10-10 17-23 17-12 0-22-5-29-14" fill="none" stroke="url(#cream)" stroke-width="12" stroke-linecap="round" filter="url(#shadow)"/>
+ <path d="M83 28c-3 5-1 9 3 9 4 0 5-4 5-7" fill="none" stroke="#d98b49" stroke-width="7" stroke-linecap="round"/>
+ <path d="M34 96c8 10 22 15 36 12 9-2 17-7 21-14" fill="none" stroke="url(#caramel)" stroke-width="12" stroke-linecap="round" filter="url(#shadow)"/>
+ <g filter="url(#shadow)" transform="translate(51 51) rotate(-8 15 14)">
+  <path d="M2 8 17 0l23 8-15 9Z" fill="#efc08a"/>
+  <path d="M2 8v19l23 9V17Z" fill="#a65e37"/>
+  <path d="M25 17 40 8v19l-15 9Z" fill="url(#choc)"/>
+  <path d="M17 0 40 8 25 17 2 8Z" fill="#c77b49" stroke="#f3c894" stroke-width="1.4"/>
+ </g>
+</svg>
