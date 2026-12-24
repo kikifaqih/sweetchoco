@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Sweet Choco — HPP & Harga Jual",
+  "short_name": "Sweet Choco",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f8f3ed",
+  "theme_color": "#4a2619",
+  "description": "Kalkulator HPP, harga jual, keuntungan, dan bundling. Data tersimpan lokal di perangkat.",
+  "icons": [
+    {"src":"./icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

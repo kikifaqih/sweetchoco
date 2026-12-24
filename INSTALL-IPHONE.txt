@@ -1,0 +1,30 @@
+SWEET CHOCO — PANDUAN iPHONE
+
+Pemasangan
+1. Upload SELURUH ISI folder ini ke repository GitHub Pages atau hosting HTTPS.
+2. Pastikan index.html, styles.css, app.js, manifest.webmanifest, sw.js, dan folder icons berada dalam folder aplikasi yang sama.
+3. Buka URL aplikasi menggunakan Safari.
+4. Tekan tombol Bagikan (ikon kotak dengan panah ke atas).
+5. Pilih Tambahkan ke Layar Utama / Add to Home Screen.
+6. Pastikan nama yang tampil adalah Sweet Choco, lalu tekan Tambah.
+7. Buka aplikasi dari ikon Sweet Choco di Home Screen.
+
+Penggunaan offline
+- Buka aplikasi sekali ketika internet tersedia agar Service Worker menyimpan app shell.
+- Setelah cache berhasil terpasang, aplikasi dapat dibuka kembali tanpa internet.
+- Seluruh data bahan, menu, resep, bundling, dan pengaturan disimpan lokal di browser/perangkat melalui IndexedDB.
+- Data tidak disinkronkan ke perangkat lain.
+
+Pencadangan
+- Buka Pengaturan > Cadangkan & pulihkan data > Unduh cadangan JSON.
+- Simpan file JSON di Files/iCloud Drive atau tempat aman lainnya.
+- Untuk memulihkan, gunakan Pulihkan dari file.
+- Jangan hapus data website/Safari sebelum membuat cadangan.
+
+Pembaruan
+- Upload file versi baru dengan nama/path yang sama.
+- Tutup Sweet Choco, buka kembali dengan internet aktif, dan tunggu pembaruan service worker.
+- Jika ikon lama masih terlihat setelah mengganti ikon, hapus web app dari Home Screen lalu pasang kembali dari Safari.
+
+Catatan
+Aplikasi ini bersifat local-first untuk satu perangkat. Kalkulasi marketplace adalah simulasi berdasarkan angka fee yang pengguna masukkan, bukan data fee langsung dari platform.

@@ -1,0 +1,20 @@
+UPLOAD SWEET CHOCO KE GITHUB PAGES
+
+Untuk memperbarui URL yang sekarang:
+https://kikifaqih.github.io/arel/
+
+1. Unduh dan ekstrak sweet-choco-redesign.zip.
+2. Buka repository GitHub bernama arel.
+3. Masuk ke direktori utama/root repository.
+4. Upload semua file dan folder dari hasil ekstrak: index.html, styles.css, app.js, sw.js, manifest.webmanifest, README.md, INSTALL-IPHONE.txt, dan folder icons.
+5. Pastikan index.html berada langsung di root repository, bukan di dalam folder sweet-choco-redesign.
+6. Pilih Replace files bila diminta, lalu Commit changes.
+7. Pastikan GitHub Pages masih aktif pada branch/folder yang sama seperti sebelumnya.
+8. Buka lagi URL Sweet Choco dengan Safari.
+
+Penting:
+- Jangan hanya mengunggah file ZIP ke repository. Upload isi hasil ekstraknya.
+- Jangan hilangkan folder icons karena berisi logo, favicon, dan ikon Home Screen.
+- Semua pemanggilan CSS, JavaScript, manifest, dan ikon menggunakan path relatif agar cocok untuk GitHub Pages project site /arel/.
+- Database lokal menggunakan nama database kompatibel dari aplikasi sebelumnya. Bila aplikasi ini dipasang pada origin dan browser yang sama, data lama tidak sengaja dihapus oleh pembaruan kode.
+- Setelah upload, buka URL dengan internet aktif agar Service Worker mendapatkan versi baru. Bila Safari masih menampilkan versi lama, tutup web app sepenuhnya lalu buka kembali. Ikon Home Screen lama mungkin perlu dihapus dan dipasang ulang agar tampilannya ikut berubah.
